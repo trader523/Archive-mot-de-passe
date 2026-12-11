@@ -4,7 +4,7 @@ Programme Windows pour ranger ses identifiants et mots de passe, protégé par u
 
 ## ⬇ Télécharger
 
-**[Coffre-Mots-De-Passe.exe](https://github.com/trader523/Archive-mot-de-passe/raw/main/apps/Coffre-Mots-De-Passe.exe)** (dossier [`apps`](apps)) — version 2.5.0
+**[Coffre-Mots-De-Passe.exe](https://github.com/trader523/Archive-mot-de-passe/raw/main/apps/Coffre-Mots-De-Passe.exe)** (dossier [`apps`](apps)) — version 3.0.0
 
 Aucune installation : place le fichier dans un dossier à toi et double-clique dessus.
 
@@ -29,5 +29,6 @@ Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Info
 - Bouton « ↶ Annuler » juste après une suppression (ou Ctrl+Z)
 - 6 langues : français, English, Español, Deutsch, Italiano, Português (⚙ Paramètres)
 - Mises à jour proposées automatiquement, vérifiées par signature numérique
+- Programme écrit en C# (.NET Framework 4.8, déjà inclus dans Windows) : léger et rapide
 
 Toutes les versions : [Releases](https://github.com/trader523/Archive-mot-de-passe/releases)
